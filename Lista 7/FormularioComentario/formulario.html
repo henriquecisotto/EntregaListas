@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <title>Formulario</title>
+</head>
+
+<body>
+    <h2>Deixe um comentário</h2>
+
+    <form id="comentario" action="" method="post">
+        <label for="lbNome">Nome:</label>
+        <input id="ipNome" name="Nome" type="text" required>
+        
+        <label for="lbEmail">Email:</label>
+        <input id="ipEmail" name="Email" type="email" required>
+        
+        <label for="lbWebsite">Website:</label>
+        <input id="ipWebsite" name="Website" type="text" required>
+        
+        <label for="lbComentario">Comentário:</label>
+        <textarea name="taMensagem" id="taMensagem" rows="8"></textarea>
+        
+        <p>Observação: seu comentário será publicado após passar pelo moderador</p>
+        
+        <input type="submit" value="Enviar">
+
+    </form>
+
+</body>
+
+</html>

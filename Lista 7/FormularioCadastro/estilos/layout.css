@@ -1,0 +1,37 @@
+* {
+    margin: 0 0 ;
+    font-size: 15px;
+}
+
+.assuntos{
+    margin-top: 5px;
+    line-height: 25px;
+}
+
+button{
+    margin-top: 10px;
+}
+
+table {
+    width: 550px;
+    border-collapse: collapse;
+}
+
+#ipNome, #ipNomeCompleto, #ipCpf, #ipEmail, #ipWebsite, #ipEndereco {
+    width: 100%;
+}
+
+label{
+    width: 5%;
+}
+
+.canto-superior-esquerdo {
+    background-color: #87CEEB;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.canto-superior-direito {
+    background-color: #000066;
+}

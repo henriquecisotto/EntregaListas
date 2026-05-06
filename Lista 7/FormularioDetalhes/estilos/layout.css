@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente na tela */
+    padding-top: 50px;
+}
+
+/* Define o tamanho limitado do formulário */
+.fieldset-compacto {
+    width: 500px; /* Largura fixa para não espalhar */
+    border: 1px solid #999;
+    padding: 15px;
+}
+
+fieldset {
+    border: 1px solid #999;
+    padding: 10px;
+}
+
+legend {
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+.tabelona {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabelona td {
+    vertical-align: top;
+    width: 50%;
+}
+
+.tabela-form {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.tabela-form td {
+    padding: 5px 2px;
+}
+
+/* Cola o label no input */
+.tabela-form td:first-child {
+    text-align: right;
+    width: 1%;
+    white-space: nowrap;
+}
+
+input[type="text"] {
+    border: 1px solid #777;
+    width: 120px; /* Inputs menores para economizar espaço */
+}
+
+#cep {
+    width: 70px;
+}

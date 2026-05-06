@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/layout.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="cadastro" action="" method="post">
+        <table>
+            <tr>
+                <td colspan="3" class="canto-superior-esquerdo">Não é associado? Faça seu cadastro</td>
+                <td class="canto-superior-direito"></td>
+            </tr>
+            <tr>
+                <td><label for="ipNome">Nome</label></td>
+                <td colspan="3"><input id="ipNome" name="nome" type="text" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipNomeCompleto">Nome Completo</label></td>
+                <td colspan="3"><input id="ipNomeCompleto" name="nome_completo" type="text" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipCpf">CPF</label></td>
+                <td colspan="3"><input id="ipCpf" name="cpf" type="text" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipEmail">E-mail</label></td>
+                <td colspan="3"><input id="ipEmail" name="email" type="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipWebsite">WebSite</label></td>
+                <td colspan="3"><input id="ipWebsite" name="website" type="url" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipEndereco">Endereço</label></td>
+                <td colspan="3"><input id="ipEndereco" name="endereco" type="text" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipBairro">Bairro</label></td>
+                <td><input id="ipBairro" name="bairro" type="text" required></td>
+                <td><label for="ipCidade">Cidade</label></td>
+                <td><input id="ipCidade" name="cidade" type="text" required></td>
+            </tr>
+            <tr>
+                <td><label for="ipCep">Cep</label></td>
+                <td><input id="ipCep" name="cep" type="text" required></td>
+                <td><label for="slUf">UF</label></td>
+                <td>
+                    <select id="slUf" name="uf">
+                        <option value="BA">BA</option>
+                        <option value="SP">SP</option>
+                        <option value="RJ">RJ</option>
+                        <option value="MG">MG</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="ipTelefone">Telefone</label></td>
+                <td><input id="ipTelefone" name="telefone" type="text"></td>
+                <td><label for="ipFax">Fax</label></td>
+                <td><input id="ipFax" name="fax" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="ipDataNascimento">Data Nascimento</label></td>
+                <td><input id="ipDataNascimento" name="data_nascimento" type="date" required></td>
+                <td><label>Sexo</label></td>
+                <td>
+                    <input type="radio" name="sexo" value="M" id="sexoM"> <label for="sexoM"
+                        style="display:inline">M</label>
+                    <input type="radio" name="sexo" value="F" id="sexoF"> <label for="sexoF"
+                        style="display:inline">F</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="ipCelular">Celular</label></td>
+                <td><input id="ipCelular" name="celular" type="text"></td>
+                <td><label for="slEstCivil">Est.Civil</label></td>
+                <td>
+                    <select name="estado_civil" id="slEstCivil">
+                        <option value="solteiro">Solteiro</option>
+                        <option value="casado">Casado(a)</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="ipLogin">Login</label></td>
+                <td><input id="ipLogin" name="login_acesso" type="text" required></td>
+                <td><label for="ipSenha">Senha</label></td>
+                <td><input id="ipSenha" name="senha_acesso" type="password" required></td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <table class="assuntos">
+                        <tr>
+                            <td>
+                                <p>Deseja receber informações sobre os seguintes assuntos abaixo:</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="checkbox" name="assuntos" value="tecnologia"> Tecnologia
+                                <input type="checkbox" name="assuntos" value="esportes"> Esportes
+                                <input type="checkbox" name="assuntos" value="automoveis"> Automóveis
+                                <input type="checkbox" name="assuntos" value="culinaria"> Culinária
+                                <input type="checkbox" name="assuntos" value="politica"> Política
+                                <input type="checkbox" name="assuntos" value="policial"> Policial
+                                <input type="checkbox" name="assuntos" value="tempo"> Tempo
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="checkbox" name="assuntos" value="cultura"> Cultura
+                                <input type="checkbox" name="assuntos" value="economia"> Economia
+                                <input type="checkbox" name="assuntos" value="jogos"> Jogos
+                                <input type="checkbox" name="assuntos" value="educacao"> Educação
+                                <input type="checkbox" name="assuntos" value="viagem"> Viagem
+                                <input type="checkbox" name="assuntos" value="empregos"> Empregos
+                                <input type="checkbox" name="assuntos" value="moda"> Moda e Estilo
+                            </td>
+
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <input type="checkbox" name="aceite_termos" required> Li as regras de cadastro e autorizo a criação
+                    do usuário
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <button type="submit">Confirmar</button>
+                    <button type="button">Retornar</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+
+</html>
